@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-213215-94CA-ConvergenceOfAlternatingReciprocalPrimeGapsWithIndexWeight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3c57532bb809854ddc98c51c8f91860fd4b10aacfb676a9de50a2c7f8c38e404",
+      "source": {
+        "revision": "8b1a0d98e9c3eedf80ab7b5c615c06a8d5c603c8",
+        "path": "README.md",
+        "sha256": "7828e52b1ad21fdde6c03b41839ea7c67db17522f45b1d5a595fd79a5372b919",
+        "authors": [
+          "Paul Erdős",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Section 5, p. 14, equation (5.3) and the surrounding discussion.",
+        "prior_credit": "Tao records the related questions on reciprocals of prime gaps and identifies the role of Zhang’s bounded-gap theorem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the sequence of real partial sums below converge?\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{n d_n}$$",
+          "title": "Convergence of alternating reciprocal prime gaps with the index weight",
+          "value": "The target fixes ordinary convergence through the ordered sequence of finite partial sums."
+        },
+        "zh": {
+          "statement": "下列实数部分和序列是否收敛？\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{n d_n}$$",
+          "title": "带下标权重的素数间隔倒数交错级数是否收敛",
+          "value": "目标用按原顺序求和所得的有限部分和序列定义通常意义的收敛。"
+        }
+      }
+    }
+  }
 }
