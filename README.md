@@ -1,3 +1,21 @@
+# Convergence of alternating reciprocal prime gaps with the index weight
+
+## Original statement
+
+Does the sequence of real partial sums below converge?
+
+$$\sum_{n=1}^N\frac{(-1)^n}{n d_n}$$
+
+## Source or original work
+
+Terence Tao, The convergence of an alternating series involving the primes, arXiv:2308.07205v3, Section 5. Section 5, p. 14, equation (5.3) and the surrounding discussion.
+
+## Definitions and assumptions
+
+Let $p_n$ be the $n$th prime, indexed by $p_1=2$, and let $d_n=p_{n+1}-p_n$. The partial sums are taken in increasing order of $n$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
